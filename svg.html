@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Svg</title>
+    <style>
+#elia, #karl, #heart, #hojhuset, #skulpturparken, #haver {  cursor: pointer; };
+
+        #svgkort {
+            max-width: 1000px;
+            margin: auto;
+            position: relative;
+        }
+       #svgkort img {
+            width: 100%;
+            height: auto;
+        }
+        #popover {
+            position:absolute;
+            background-color: white;
+            border: 1px solid black;
+            padding: 10px;
+            z-index: 10;
+            width: 300px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-size: 18px;
+            box-shadow: 10px 10px 20px rgba(0,0,0,0.2);
+        
+        }
+    </style>
+</head>
+<body>
+    
+    <section id="svgkort">
+            <div id="popover" popover>
+                <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/17/73/27/7d/img-20190508-091616-largejpg.jpg?w=700&h=-1&s=1" alt="">
+                <p id="tekst">Popover content</p></div>   
+<svg id="julekalenderSVG" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1366 768">
+    <g id="Baggrund">
+      <image width="1366" height="768" xlink:href="julekalender.png"/>
+    </g>
+    <g id="Poi">
+      <g id="poi4" data-name="4">
+        <rect id="rect4" x="731.27" y="454.33" width="82.63" height="61.92" transform="translate(-17 28.19) rotate(-2.07)" fill="#2bbfbb" opacity=".05"/>
+      </g>
+      <g id="poi3" data-name="3">
+        <rect id="rect3" x="550.1" y="458.87" width="91.57" height="62.56" transform="translate(-17.29 21.81) rotate(-2.07)" fill="#5eccc9" opacity=".05"/>
+      </g>
+      <g id="poi2" data-name="2">
+        <rect id="rect2" x="709.15" y="363.17" width="91.57" height="58.89" transform="translate(-13.67 27.49) rotate(-2.07)" fill="#5dcecb" opacity=".05"/>
+      </g>
+      <g id="poi1" data-name="1">
+        <rect id="rect1" x="575.04" y="366.27" width="91.57" height="58.89" transform="translate(-13.87 22.65) rotate(-2.07)" fill="#366" opacity=".05"/>
+      </g>
+    </g>
+  </svg>
+
+
+    </section>
+    <script type="text/javascript" src="script2.js"></script>
+</body>
+</html>
